@@ -1,16 +1,16 @@
 package com.faboslav.friendsandfoes.beekeeperhut.platform.fabric;
 
 import com.faboslav.friendsandfoes.beekeeperhut.init.BeekeeperHutStructureProcessorTypes;
+import com.faboslav.friendsandfoes.beekeeperhut.registry.RegistryEntry;
 import com.faboslav.friendsandfoes.beekeeperhut.world.processor.fabric.BeekeeperHutArmorStandProcessor;
 import com.faboslav.friendsandfoes.beekeeperhut.world.processor.fabric.BeekeeperHutItemFrameProcessor;
 import com.mojang.serialization.MapCodec;
-import com.teamresourceful.resourcefullib.common.registry.RegistryEntry;
 
 //? if >=26.2 {
 import net.minecraft.world.level.levelgen.structure.templatesystem.StructureProcessor;
 //?} else {
-//import net.minecraft.world.level.levelgen.structure.templatesystem.StructureProcessorType;
-//?}
+/*import net.minecraft.world.level.levelgen.structure.templatesystem.StructureProcessorType;
+*///?}
 
 public final class ProcessorTypes implements com.faboslav.friendsandfoes.beekeeperhut.platform.ProcessorTypes
 {

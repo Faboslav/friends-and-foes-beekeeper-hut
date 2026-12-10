@@ -4,6 +4,11 @@ import com.faboslav.friendsandfoes.beekeeperhut.platform.fabric.ProcessorTypes;
 import com.faboslav.friendsandfoes.beekeeperhut.util.world.processor.BeekeeperHutArmorStandProcessorHelper;
 import com.faboslav.friendsandfoes.common.world.processor.StructureEntityProcessor;
 import com.mojang.serialization.MapCodec;
+
+//? if <1.21.1 {
+/*import com.mojang.serialization.Codec;
+*///?}
+
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.ServerLevelAccessor;
@@ -14,12 +19,16 @@ import org.jetbrains.annotations.Nullable;
 //? if >= 26.2 {
 import net.minecraft.world.level.levelgen.structure.templatesystem.StructureProcessor;
 //?} else {
-//import net.minecraft.world.level.levelgen.structure.templatesystem.StructureProcessorType;
-//?}
+/*import net.minecraft.world.level.levelgen.structure.templatesystem.StructureProcessorType;
+*///?}
 
 public final class BeekeeperHutArmorStandProcessor extends StructureEntityProcessor
 {
+	//? if >=1.21.1 {
 	public static final MapCodec<BeekeeperHutArmorStandProcessor> CODEC = MapCodec.unit(BeekeeperHutArmorStandProcessor::new);
+	//?} else {
+	/*public static final Codec<BeekeeperHutArmorStandProcessor> CODEC = Codec.unit(BeekeeperHutArmorStandProcessor::new);
+	*///?}
 
 	private BeekeeperHutArmorStandProcessor() {
 	}

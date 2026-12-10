@@ -30,6 +30,26 @@ tasks {
     processResources {
         dependsOn(commonResources)
         from(commonResources)
+
+		if (project.stonecutterBuild.eval(commonMod.mc, "<1.21.1")) {
+			val namespaces = listOf("friendsandfoes")
+			val renamedFolders = mapOf(
+				"structure" to "structures",
+				"loot_table" to "loot_tables",
+			)
+
+			eachFile eachFile@{
+				for (namespace in namespaces) {
+					for ((singular, plural) in renamedFolders) {
+						val prefix = "data/$namespace/$singular/"
+						if (path.startsWith(prefix)) {
+							path = path.replaceFirst(prefix, "data/$namespace/$plural/")
+							return@eachFile
+						}
+					}
+				}
+			}
+		}
     }
 }
 

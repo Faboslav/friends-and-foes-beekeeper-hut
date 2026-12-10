@@ -7,8 +7,8 @@ import net.minecraft.world.level.levelgen.structure.templatesystem.StructurePlac
 import net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemplate;
 
 //? if < 1.21.5 {
-//import net.minecraft.nbt.ListTag;
-//?}
+/*import net.minecraft.nbt.ListTag;
+*///?}
 
 /**
  * Inspired by use in Better Strongholds mod

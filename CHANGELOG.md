@@ -1,3 +1,9 @@
+## 3.0.5
+
+- Ported to 26.4
+- Backported to 1.20.1
+- Removed Resourceful Lib dependency
+
 ## 3.0.4
 
 - Fixed beekeeper hut item frames and armor stand not being randomized
